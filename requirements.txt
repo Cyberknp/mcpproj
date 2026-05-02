@@ -1,0 +1,7 @@
+ollama
+litellm
+python-dotenv
+pydantic
+chromadb
+sentence-transformers
+jinja2
