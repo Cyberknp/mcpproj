@@ -1,0 +1,18 @@
+Artificial intelligence is the simulation of human intelligence by machines.
+AI systems can perform tasks like visual perception, speech recognition, and decision-making.
+
+Machine learning is a subset of AI that enables computers to learn from data.
+Instead of being explicitly programmed, ML models improve through experience.
+Common ML algorithms include linear regression, decision trees, and neural networks.
+
+Deep learning uses neural networks with many layers to model complex patterns.
+It is particularly effective for image recognition, natural language processing, and speech synthesis.
+Deep learning requires large datasets and significant computational power.
+
+Natural language processing (NLP) allows computers to understand and generate human language.
+Applications of NLP include chatbots, translation tools, and sentiment analysis.
+Transformer models like BERT and GPT have revolutionized the NLP field since 2017.
+
+Vector databases store data as high-dimensional vectors for semantic similarity search.
+Unlike traditional databases that match exact keywords, vector DBs find conceptually similar content.
+ChromaDB, Pinecone, and Weaviate are popular vector database solutions.

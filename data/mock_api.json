@@ -1,0 +1,32 @@
+{
+  "articles": [
+    {
+      "id": "art_001",
+      "title": "Introduction to RAG Systems",
+      "content": "Retrieval-Augmented Generation combines information retrieval with text generation. A RAG system first retrieves relevant documents from a knowledge base, then uses them as context for the LLM to generate accurate, grounded responses.",
+      "source": "tech_blog",
+      "date": "2024-01-15"
+    },
+    {
+      "id": "art_002",
+      "title": "Why Local LLMs Matter",
+      "content": "Running LLMs locally provides data privacy, eliminates API costs, and removes dependency on internet connectivity. Tools like Ollama make it easy to run models like Mistral and Llama 3 on consumer hardware.",
+      "source": "tech_blog",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "art_003",
+      "title": "Understanding Vector Embeddings",
+      "content": "Embeddings are numerical representations of text in high-dimensional space. Semantically similar texts produce vectors that are geometrically close. This property enables semantic search, where meaning matters more than exact word matching.",
+      "source": "tech_blog",
+      "date": "2024-03-10"
+    },
+    {
+      "id": "art_004",
+      "title": "ETL Pipelines for AI Systems",
+      "content": "ETL stands for Extract, Transform, Load. In AI systems, ETL pipelines prepare raw documents for ingestion into vector stores. This involves cleaning text, splitting into chunks, generating embeddings, and storing with metadata for later retrieval.",
+      "source": "tech_blog",
+      "date": "2024-04-05"
+    }
+  ]
+}
